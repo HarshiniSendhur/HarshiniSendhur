@@ -72,12 +72,6 @@ Aspiring to build a career in the semiconductor and VLSI industry, exploring inn
 - Continuous learning and development
 
 ---
-
-<p align="center">
-  <b>✨ Learning Today, Innovating Tomorrow ✨</b>
-</p>
-
-  
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HarshiniSendhur&show_icons=true&theme=tokyonight)
@@ -115,6 +109,12 @@ Aspiring to build a career in the semiconductor and VLSI industry, exploring inn
 <p align="center">
   ⭐ Keep Learning | Keep Building | Keep Growing ⭐
 </p>
+
+<p align="center">
+  <b>✨ Learning Today, Innovating Tomorrow ✨</b>
+</p>
+
+  
 
 
 
