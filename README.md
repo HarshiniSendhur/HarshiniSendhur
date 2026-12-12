@@ -44,10 +44,21 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshiniSendhur&layout=compact&theme=tokyonight)
 
 
-### 📫 Connect With Me
+## 🌐 Connect With Me
 
-- GitHub: [@HarshiniSendhur](https://github.com/HarshiniSendhur)
+<p align="left">
+<a href=https://www.linkedin.com/in/harshini-sendhur-1bb535387 target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
 
----
+<a href="mailto:harshinisendhu2008@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/HarshiniSendhur">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+</p>
+
 
 *Learning, building, and growing one project at a time!* ✨
