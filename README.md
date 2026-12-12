@@ -53,13 +53,6 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 
 ![Visitors](https://komarev.com/ghpvc/?username=HarshiniSendhur&label=Profile%20Views&color=blueviolet&style=for-the-badge)
 
-
-## 🐍 My Contribution Graph
-
-![Snake animation](https://raw.githubusercontent.com/HarshiniSendhur/HarshiniSendhur/output/github-contribution-grid-snake.svg)
-
-
-
 ## 🌐 Connect With Me
 
 <p align="left">
