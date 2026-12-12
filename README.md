@@ -1,5 +1,10 @@
 # Hi, I'm Harshini! 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+VLSI+Engineer;Embedded+Systems+Enthusiast;Semiconductor+Technology+Learner;Electrical+and+Electronics+Engineering+Student" />
+</p>
+
+
 ### B.E. EEE Student | Aspiring VLSI & Semiconductor Engineer
 
 Welcome to my GitHub profile!
