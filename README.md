@@ -77,4 +77,16 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 </p>
 
 
+<h2 align="center">✨ Thanks for Visiting My Profile! ✨</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  ⭐ Keep Learning | Keep Building | Keep Growing ⭐
+</p>
+
+
+
 *Learning, building, and growing one project at a time!* ✨
