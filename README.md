@@ -36,6 +36,14 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 - Embedded Systems
 - IoT Development
 
+  
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HarshiniSendhur&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshiniSendhur&layout=compact&theme=tokyonight)
+
+
 ### 📫 Connect With Me
 
 - GitHub: [@HarshiniSendhur](https://github.com/HarshiniSendhur)
