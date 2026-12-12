@@ -41,6 +41,42 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 - Embedded Systems
 - IoT Development
 
+
+---
+
+## 🔬 Technical Interests
+
+- VLSI Design & Digital Electronics
+- Semiconductor Technology
+- Embedded Systems
+- Microcontrollers
+- Verilog HDL
+- IoT & Hardware Design
+
+## 📚 Currently Learning
+
+- Digital Logic Design
+- Verilog Programming
+- Embedded C
+- Semiconductor Fundamentals
+
+## 🎯 Career Goals
+
+Aspiring to build a career in the semiconductor and VLSI industry, exploring innovative hardware technologies and developing practical engineering skills.
+
+## 💡 My Interests
+
+- Exploring new technologies
+- Learning through hands-on projects
+- Problem-solving
+- Continuous learning and development
+
+---
+
+<p align="center">
+  <b>✨ Learning Today, Innovating Tomorrow ✨</b>
+</p>
+
   
 ## 📊 GitHub Stats
 
