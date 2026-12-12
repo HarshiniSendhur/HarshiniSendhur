@@ -49,6 +49,40 @@ An IoT-based project designed to monitor motor temperature, vibration, and curre
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshiniSendhur&layout=compact&theme=tokyonight)
 
 
+## 👀 Profile Visitors
+
+![Visitors](https://komarev.com/ghpvc/?username=HarshiniSendhur&label=Profile%20Views&color=blueviolet&style=for-the-badge)
+
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: HarshiniSendhur
+          outputs: dist/github-contribution-grid-snake.svg
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+
+
+
 ## 🌐 Connect With Me
 
 <p align="left">
